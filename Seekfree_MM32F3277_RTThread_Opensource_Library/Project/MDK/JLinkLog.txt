@@ -1,0 +1,18 @@
+T1E2C 000:012.213   SEGGER J-Link V7.22b Log File
+T1E2C 000:012.367   DLL Compiled: Jun 17 2021 17:22:49
+T1E2C 000:012.395   Logging started @ 2022-03-12 11:44
+T1E2C 000:012.424 - 12.438ms
+T1E2C 000:012.458 JLINK_SetWarnOutHandler(...)
+T1E2C 000:012.488 - 0.043ms
+T1E2C 000:012.517 JLINK_OpenEx(...)
+T1E2C 000:017.853   Looking for J-Link GUI Server exe at: F:\keil5 mdk\CORE\ARM\Segger\JLinkGUIServer.exe
+T1E2C 000:018.050   Looking for J-Link GUI Server exe at: \JLinkGUIServer.exe
+T1E2C 000:318.853   Failed to connect to J-Link GUI Server.
+T1E2C 004:281.165   
+  ***** Error: 
+T1E2C 004:281.246   Cannot connect to J-Link
+T1E2C 004:344.434 - 4331.953ms returns "Cannot connect to J-Link"
+T1E2C 005:834.338 JLINK_Close()
+T1E2C 005:846.213 - 11.920ms
+T1E2C 005:846.273   
+T1E2C 005:846.301   Closed
